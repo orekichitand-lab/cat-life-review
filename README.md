@@ -6,4 +6,4 @@
 
 > You work past dark to pay for a sunbeam you never lie in, date people who smell like hurry, and only breathe slowly when I sleep on your chest.
 
-A deterministic Python entry for the [Your Cat's One-Line Review of Your Life Choices](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) competition that renders a single-line feline verdict on human work, money, and relationships to `/output/entry.txt`.
+Running `main.py` deterministically writes this 143-character UTF-8 feline verdict on human work, money, and relationships to `/output/entry.txt` for the [Your Cat's One-Line Review of Your Life Choices](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70) competition.
